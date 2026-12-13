@@ -6,7 +6,7 @@
 <title>Happy Colors 快樂認色</title>
 <meta name="description" content="快樂認色 Happy Colors：俾兩至四歲小朋友玩嘅廣東話認顏色遊戲。A Cantonese color game for toddlers.">
 <meta name="theme-color" content="#FFF6E5">
-<meta name="app-version" content="10j">
+<meta name="app-version" content="10k">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -71,6 +71,8 @@
   .overlay button .en-line, #again-btn .en-line { color: inherit; font-weight: 700; }
   #again-btn .txt { display: flex; flex-direction: column; text-align: left; }
   .note { margin: 0; max-width: 46em; padding: 0 16px; font-size: clamp(12px, 3.4vh, 16px); line-height: 1.45; color: #6a5a50; }
+  #backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
+  #backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
 
   /* ---------- game ---------- */
   #game { background: linear-gradient(#FFF6E5 0 66%, #F6E4C3 66% 100%); justify-content: center; }
@@ -199,6 +201,7 @@
     <p class="sub">同小朋友一齊認顏色<span class="en-line" lang="en">Learn colors together with your child</span></p>
     <div class="mini" id="startMini" aria-hidden="true"></div>
     <button id="startBtn" class="big-btn" type="button" aria-label="開始玩 Start">開始<span class="en-line" lang="en" aria-hidden="true">Start</span></button>
+    <a id="backHub" href="https://julianzhumin.github.io/AstraGarten/">返回星星學樂園</a>
     <p class="note" id="voiceNote"></p>
     <p class="note">八個顏色精靈會逐個出嚟講自己係咩顏色，跟住聽住個顏色，㩒啱嗰個精靈！<span class="en-line" lang="en">Eight Color Genies come out one by one and say their color. Then listen for the color and tap the right Genie!</span></p>
   </section>
@@ -253,7 +256,7 @@
 (function () {
   'use strict';
   var APP_NAME = { zh: '快樂認色', en: 'Happy Colors' };   // also in <title>, apple-mobile-web-app-title, manifest.json, README
-  var APP_VERSION = '10j';   // bump together with CACHE in sw.js
+  var APP_VERSION = '10k';   // bump together with CACHE in sw.js
   var HUB_URL = 'https://julianzhumin.github.io/AstraGarten/';  // 星星學樂園 — parent No / Done
   var params = new URLSearchParams(location.search);
   var SPEED = Math.max(0.25, Math.min(20, parseFloat(params.get('speed')) || 1));   // test hook: ?speed=4 makes everything faster
